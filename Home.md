@@ -5,7 +5,7 @@
 ## AIM : 
 To develop a mashup application to display calories for weight served for searched word and also speak out the searched word
 
-## INPUT:
+## CODE SNIPPETS:
 
 ![](https://github.com/rishitha20/ICP3/blob/master/documentation/IN1.PNG?raw=true)
 
