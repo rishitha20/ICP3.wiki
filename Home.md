@@ -1,8 +1,9 @@
-# NAME : RISHITHA BOBBA
+## NAME : RISHITHA BOBBA
 
-# CLASS ID: 4
+## CLASS ID: 4
 
-## AIM :To develop a mashup application to display calories for weight served for searched word and also speak out the searched word
+## AIM : 
+To develop a mashup application to display calories for weight served for searched word and also speak out the searched word
 
 ## CODE SNIPPETS:
 
