@@ -12,7 +12,7 @@ To develop a mashup application to display calories for weight served for search
 
 ![](https://github.com/rishitha20/ICP3/blob/master/documentation/IN2.PNG?raw=true)
 
-## OUTPUT
+## OUTPUT:
 
 ![](https://github.com/rishitha20/ICP3/blob/master/documentation/OUT1.PNG?raw=true)
 
